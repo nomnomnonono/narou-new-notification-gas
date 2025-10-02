@@ -21,7 +21,7 @@ function getNewNovels(sheet, formattedData) {
   const newNovels = [];
 
   for (ncode of NCODES) {
-    const response =  UrlFetchApp.fetch(`https://api.syosetu.com/novelapi/api/?ncode=${ncode}&out=json`);
+    const response =  UrlFetchApp.fetch(`https://api.syosetu.com/novelapi/api/?ncode=${ncode}&out=json&of=t-gl-ga`);
     const result = JSON.parse(response.getContentText());
     const [title, lastupDate, numEpisodes] = [result[1].title, result[1].general_lastup, result[1].general_all_no];
 
