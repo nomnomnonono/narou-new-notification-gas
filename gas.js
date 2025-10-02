@@ -30,7 +30,7 @@ function getNewNovels(sheet, formattedData) {
         updateSheet(sheet, formattedData[ncode].row, lastupDate, col=3);
         updateSheet(sheet, formattedData[ncode].row, numEpisodes, col=4);
         const urls = []
-        for (let n = formattedData[ncode].numEpisodes; n <= numEpisodes; n++) {
+        for (let n = formattedData[ncode].numEpisodes + 1; n <= numEpisodes; n++) {
           urls.push(`https://ncode.syosetu.com/${ncode}/${n}`)
         }
         newNovels.push({title: title, urls: urls});
